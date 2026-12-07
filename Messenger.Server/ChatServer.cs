@@ -190,7 +190,9 @@ namespace Messenger.Server
                 {
                     await other.SendAsync(text);
                 }
-                catch (Exception){}
+                catch (Exception)
+                {
+                }
             }
         }
     }

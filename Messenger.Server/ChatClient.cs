@@ -7,13 +7,13 @@ namespace Messenger.Server
     {
         private static bool exiting = false;
 
-        public static async Task RunAsync(string host, string name)
+        public static async Task RunAsync(string host, string name, int port = Program.Port)
         {
             TcpClient client = new TcpClient();
 
             try
             {
-                await client.ConnectAsync(host, Program.Port);
+                await client.ConnectAsync(host, port);
             }
             catch (SocketException ex)
             {
